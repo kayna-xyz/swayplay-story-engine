@@ -1,4 +1,5 @@
 # Partner Track — Story Bible  (status: 初稿 | gate: 待批人设世界观, sample, pending Ky)
+**Paywall placement: pending AB test** (decided by another team; ch4 below is a placeholder, not final). Chinese review copy: `bible.zh.md`.
 **Category:** 男频重生创业爽文 · **Audience:** 男频 · **Market:** NA (en-US) · **Length:** 短篇 (6 chapters, ~25 min)
 
 **Logline:** Laid off and dead at 36, Ethan Cole wakes in 2019 on the day his venture firm will scapegoat him, knowing which star company is a fraud and which garage startup will be worth billions.

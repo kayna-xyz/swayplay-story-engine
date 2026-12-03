@@ -161,5 +161,5 @@ d = {
   {"id": "ch01.c2", "type": "discovery", "scene_id": "s1", "title": "The number on the slide", "shot_prompt": "Vertical 15s: a man in a gray blazer wakes at a boardroom table; slow push-in on a glowing slide reading $41.2M ARR; flashback glimpse of a parking garage floor; he looks up as every head turns.", "paid": True, "highlight_card_title": "Reborn at the partner meeting"}],
  "hook": {"type": "reveal", "cliffhanger": "An anonymous email says Halcyon's audit letter wasn't signed by who Victor says. In his old life, Elena never sent this email. Something already changed.", "next_chapter_promise": "Ch2: 6 a.m. at the Caltrain lot: who signed the audit letter, and why Elena is scared."},
  "payoff": {"type": "reversal / competence", "description": "Ethan exposes or probes Halcyon's inflated ARR in front of the partners, and the room goes silent."},
- "paywall": {"free": True, "first_paid": False, "note": "Free chapter. Paywall begins at ch4 (see outline). Cinematics are paid add-ons."}}
+ "paywall": {"free": True, "first_paid": False, "note": "Free chapter. Paywall placement pending AB test (see outline). Cinematics are paid add-ons."}}
 json.dump(d, open("stories/partner-track/chapters/ch01.json", "w"), indent=2, ensure_ascii=False)
